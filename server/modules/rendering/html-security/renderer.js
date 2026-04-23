@@ -29,7 +29,7 @@ module.exports = {
 
       if (config.allowIFrames) {
         allowedTags.push('iframe')
-        allowedAttrs.push('allow')
+        allowedAttrs.push('allow', 'allowfullscreen', 'frameborder', 'width', 'height')
       }
 
       input = DOMPurify.sanitize(input, {
